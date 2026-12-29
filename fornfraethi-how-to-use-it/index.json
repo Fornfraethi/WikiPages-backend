@@ -1,0 +1,48 @@
+{
+  "format": "fornfraethi-public-wiki",
+  "version": 1,
+  "wikiName": "Fornfraethi - How to use it",
+  "slug": "fornfraethi-how-to-use-it",
+  "publishedAt": "2026-12-29T16:45:23.231Z",
+  "pages": [
+    {
+      "title": "Accounts and Security",
+      "content": "# Accounts and Security\n\nFornfraethi has two separate parts: your local vault and your online publishing account.\n\n- You do not need an account to create and use local wikis.\n- You need a publishing account to publish wikis online.\n- Your publishing username and password are separate from your vault password.\n\n## Keep your data safe\n\n- Never share your passwords or administrator setup token.\n- Use a strong, unique publishing password.\n- Keep regular encrypted vault backups.\n- Only give administrative access to people you trust.\n- Think carefully before publishing anything publicly.\n\nAdministrative access can allow a person to manage other people's published wikis. Only trusted people should receive it."
+    },
+    {
+      "title": "Creating and Editing Pages",
+      "content": "# Creating and Editing Pages\n\nPages hold the information in your wiki. You can use them for notes, research, guides, stories, worldbuilding, projects and documentation.\n\n## Create a page\n\n1. Open the wiki where the page should belong.\n2. Choose **New**.\n3. Enter a clear page title.\n4. Add your content in the editor.\n5. Save the page.\n\n## Link pages together\n\nType a page link using double square brackets:\n\n```text\n[[Page Name]]\n```\n\nReplace Page Name with the exact title of the page you want to link to. For example, [[Getting Started]].\n\nUse descriptive titles and links to make large wikis easier to navigate."
+    },
+    {
+      "title": "Getting Started",
+      "content": "# Getting Started\n\nYou can start using Fornfraethi without registering or signing in.\n\n1. Open Fornfraethi.\n2. Unlock your local vault, or create one if this is your first time.\n3. Create a wiki and give it a name.\n4. Open the wiki and create your first page.\n5. Add your information and save your changes.\n\n## Understanding the workspace\n\n- **New wiki** creates another separate wiki in your vault.\n- **New** creates a page in the currently selected wiki.\n- **Edit** lets you change the page you are viewing.\n- **Add image** inserts an image into your content.\n- **Export** creates a backup you can keep somewhere safe.\n\nUse [[Creating and Editing Pages]] to learn about pages and links."
+    },
+    {
+      "title": "Images and Customisation",
+      "content": "# Images and Customisation\n\n## Add an image\n\n1. Open the page you want to edit.\n2. Choose **Add image**.\n3. Select an image from your device.\n4. Insert it into the page and save your changes.\n\nImages added through the editor are stored with your local encrypted vault.\n\n## Customise your wiki\n\nFornfraethi includes an appearance system with a pixel-inspired style. Use the appearance controls available in your edition to adjust the look of your wiki, including its font options where available.\n\nKeep images and fonts you want to use backed up along with your wiki data."
+    },
+    {
+      "title": "Publishing Your Wiki",
+      "content": "# Publishing Your Wiki\n\nPublishing puts a copy of your selected wiki online so other people can read it.\n\n## Before publishing\n\n- Make sure you are connected to the internet.\n- Create or sign in to your Fornfraethi publishing account.\n- Check the wiki carefully before making it public.\n- Remove private information, passwords and personal documents.\n\n## Publish\n\n1. Open the publishing section of Fornfraethi.\n2. Sign in to your publishing account.\n3. Select the wiki you want to publish.\n4. Follow the publishing prompts and wait for the upload to finish.\n5. Open the published address to check that the wiki is available.\n\nA published wiki may have an address similar to:\n\n```text\nhttps://fornfraethi.github.io/wiki/public/your-wiki/\n```\n\nThe actual address depends on the wiki's published slug.\n\n## Remember\n\nPublishing is different from saving locally. Only publish content you are happy to make publicly accessible. Changes made locally may need to be published again to update the online version."
+    },
+    {
+      "title": "Troubleshooting",
+      "content": "# Troubleshooting\n\n## My wiki is not appearing online\n\n- Check your internet connection.\n- Make sure you are signed in to your publishing account.\n- Check that the publishing process completed successfully.\n- Read any error message shown by Fornfraethi.\n\n## I cannot unlock my vault\n\n- Check that you entered the correct vault password.\n- Try the same browser and device where the vault was created.\n- If you have an exported backup, keep it safe and use the supported restore process.\n\n## My images are missing\n\n- Check that the images were successfully added to the page.\n- Make sure you opened the correct wiki.\n- Check that you are using the browser profile containing your vault.\n\n## Publishing fails\n\n- Check your connection.\n- Sign in again if your session has expired.\n- Try publishing again and note the exact error message.\n\nIf you need help, share the error text, but never share passwords, tokens or private backup files."
+    },
+    {
+      "title": "Welcome to Fornfraethi",
+      "content": "# Welcome to Fornfraethi!\n\nYour knowledge. Your wiki. Your world.\n\nFornfraethi is a personal wiki platform where you can create, organise, customise and publish your own wikis.\n\nYou can create and use wikis locally without an account. A publishing account is only needed when you want to put a wiki online.\n\n## Start here\n\n- [[Getting Started]] — learn the basics.\n- [[Creating and Editing Pages]] — add and organise information.\n- [[Images and Customisation]] — personalise your wiki.\n- [[Your Encrypted Vault]] — understand local storage and backups.\n- [[Publishing Your Wiki]] — share a wiki online.\n- [[Accounts and Security]] — protect your account and data.\n- [[Troubleshooting]] — solve common problems.\n\nThis guide is included in newly created wikis. You can edit or remove these guide pages whenever you like."
+    },
+    {
+      "title": "Your Encrypted Vault",
+      "content": "# Your Encrypted Vault\n\nYour wikis and images are stored locally in an encrypted vault in your browser.\n\n- Ordinary local editing does not require an online account.\n- Your vault password protects access to the encrypted vault.\n- Your vault password is separate from your publishing account password.\n- Your local vault does not automatically sync to your other devices.\n\n## Back up your vault\n\nUse **Export** regularly and store the exported backup somewhere safe. Keep a backup before changing devices or browsers.\n\n## Important\n\nYour vault is tied to the browser storage on the device where you use it. Clearing browser data, changing browsers or switching devices can make the local vault unavailable unless you have a backup.\n\nIf you forget your vault password, the encrypted data may not be recoverable. Keep the password safe."
+    }
+  ],
+  "images": {},
+  "appearance": {
+    "theme": "midnight",
+    "fontFamily": "OSPixelSans",
+    "fontSize": 25
+  },
+  "customFont": null
+}
