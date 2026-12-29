@@ -1,0 +1,28 @@
+{
+  "format": "fornfraethi-public-wiki",
+  "version": 1,
+  "wikiName": "test-wiki",
+  "slug": "test-wiki",
+  "publishedAt": "2026-12-29T14:53:41.304Z",
+  "pages": [
+    {
+      "title": "About Fornfraethi",
+      "content": "Fornfraethi is a personal wiki and publishing space for collecting knowledge.\n\nThis wiki is its own guide: it will explain how to use Fornfraethi, configure it, and publish other wikis."
+    },
+    {
+      "title": "Getting Started",
+      "content": "# Getting Started\n\nFornfraethi lets you create and organise separate wikis in one private vault.\n\n- Use **New wiki** to create another wiki.\n- Use **New** to add a page to the selected wiki.\n- Use **[[Page Name]]** to link pages together.\n- Use **Add image** to insert an image.\n- Use **Export** to make an encrypted backup.\n\nYour vault is encrypted on this device. Publishing will be a separate action, and only pages you choose to publish will be sent."
+    },
+    {
+      "title": "Welcome",
+      "content": "Welcome to **Fornfraethi** — your personal wiki library!\n\nThis first wiki is the official guide to Fornfraethi.\n\nStart with [[Getting Started]] to learn how to use your archive.\n\nYou can create other independent wikis for subjects such as mythology, history, or bestiaries."
+    }
+  ],
+  "images": {},
+  "appearance": {
+    "theme": "midnight",
+    "fontFamily": "OSPixelSans",
+    "fontSize": 28
+  },
+  "customFont": null
+}
